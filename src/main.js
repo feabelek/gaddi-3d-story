@@ -3882,7 +3882,7 @@ function updateMapVisibility() {
         map.setLayoutProperty(
           layerId,
           'visibility',
-          showLadakhStory ? 'visible' : 'none'
+          'none'
         );
       }
     }
@@ -6892,9 +6892,9 @@ map.on(
               'match',
               ['get', 'story_type'],
               'home',
-              '●',
+              '△',
               'destination',
-              '◇',
+              '●',
               '●'
             ],
             'text-size': [

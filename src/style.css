@@ -271,6 +271,8 @@ body::after {
 
 
   white-space: nowrap;
+
+  overflow: visible;
 }
 
 
@@ -347,6 +349,12 @@ body::after {
 
   position: absolute;
 
+  display: block;
+
+  pointer-events: none;
+
+  z-index: 0;
+
   left: 50%;
   top: 50%;
 
@@ -375,6 +383,19 @@ body::after {
     2.5s
     ease-out
     infinite;
+
+  box-shadow: 0 0 12px rgba(226, 180, 90, 0.72);
+}
+
+
+.case-study-marker.active .case-study-dot {
+  z-index: 1;
+
+  box-shadow:
+    0 0 0 4px rgba(226, 180, 90, 0.17),
+    0 0 14px rgba(226, 180, 90, 0.58);
+
+  filter: drop-shadow(0 0 6px rgba(226, 180, 90, 0.8));
 }
 
 
@@ -1763,7 +1784,7 @@ body.image-viewer-open {
   border-radius: 0;
 
   background: transparent;
-  box-shadow: 0 2px 5px rgba(14, 12, 8, 0.42);
+  box-shadow: none;
 
   object-fit: contain;
   user-select: none;
