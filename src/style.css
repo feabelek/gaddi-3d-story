@@ -1670,11 +1670,33 @@ body.image-viewer-open {
 
 .legend-home,
 .legend-destination {
-  color: #f3d47b;
+  color: #ffffff;
 
   font-size: 20px;
 
   line-height: 1;
+}
+
+
+.legend-circle {
+  font-size: 15px;
+  line-height: 1;
+  text-align: center;
+}
+
+
+.legend-white {
+  color: #ffffff;
+}
+
+
+.legend-orange {
+  color: #f18700;
+}
+
+
+.legend-blue {
+  color: #55aadd;
 }
 
 
@@ -1730,7 +1752,17 @@ body.image-viewer-open {
 
   border-radius: 20px;
 
-  background: #e8ad4f;
+  background: #f18700;
+}
+
+
+.legend-route-orange::before {
+  background: #f18700;
+}
+
+
+.legend-route-blue::before {
+  background: #55aadd;
 }
 
 

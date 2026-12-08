@@ -1192,100 +1192,43 @@ legend.id =
   'map-legend';
 
 
-legend.innerHTML = `
-
-  <div class="legend-heading">
-    Summer Migration
-  </div>
-
-
+const LEGEND_ITEM = (icon, label) => `
   <div class="legend-item">
-
-    <span class="legend-home">
-      △
-    </span>
-
-    <span>
-      Home Village
-    </span>
-
+    ${icon}
+    <span>${label}</span>
   </div>
-
-
-  <div class="legend-item">
-
-    <span class="legend-shearing">
-      ✂
-    </span>
-
-    <span>
-      Shearing Location
-    </span>
-
-  </div>
-
-
-  <div class="legend-item">
-
-    <span class="legend-stop">
-      ●
-    </span>
-
-    <span>
-      Route points
-    </span>
-
-  </div>
-
-
-  <div class="legend-item">
-
-    <span class="legend-destination">
-      ◇
-    </span>
-
-    <span>
-      Summer Grazing Grounds
-    </span>
-
-  </div>
-
-
-  <div class="legend-item">
-
-    <span class="legend-route"></span>
-
-    <span>
-      Migration Route
-    </span>
-
-  </div>
-
-
-  <div class="legend-item">
-
-    <span class="legend-cultural">
-      ✦
-    </span>
-
-    <span>
-      Cultural Site
-    </span>
-
-  </div>
-
-
-  <div class="legend-item">
-
-    <span class="legend-protected"></span>
-
-    <span>
-      Kugti Wildlife Sanctuary
-    </span>
-
-  </div>
-
 `;
+
+const LEGENDS = {
+  himachal: `
+    <div class="legend-heading">Legend</div>
+    ${LEGEND_ITEM('<span class="legend-home">△</span>', 'Home Village')}
+    ${LEGEND_ITEM('<span class="legend-circle legend-white">●</span>', 'Halt Locations')}
+    ${LEGEND_ITEM('<span class="legend-circle legend-orange">●</span>', 'Summer Grazing Grounds')}
+    ${LEGEND_ITEM('<span class="legend-circle legend-blue">●</span>', 'Winter Grazing Grounds')}
+    ${LEGEND_ITEM('<span class="legend-route legend-route-orange"></span>', 'Summer Migratory Route')}
+    ${LEGEND_ITEM('<span class="legend-route legend-route-blue"></span>', 'Winter Migratory Route')}
+    ${LEGEND_ITEM('<span class="legend-protected"></span>', 'Kugti Wildlife Sanctuary')}
+  `,
+  ladakh: `
+    <div class="legend-heading">Legend</div>
+    ${LEGEND_ITEM('<span class="legend-home">△</span>', 'Home Village')}
+    ${LEGEND_ITEM('<span class="legend-circle legend-white">●</span>', 'Halt Locations')}
+    ${LEGEND_ITEM('<span class="legend-route legend-route-orange"></span>', 'Summer Migratory Routes')}
+  `,
+  arunachal: `
+    <div class="legend-heading">Legend</div>
+    ${LEGEND_ITEM('<span class="legend-home">△</span>', 'Home Village')}
+    ${LEGEND_ITEM('<span class="legend-circle legend-white">●</span>', 'Halt Locations')}
+    ${LEGEND_ITEM('<span class="legend-route legend-route-orange"></span>', 'Summer Migratory Routes')}
+  `
+};
+
+function renderLegend(storyId = activeStoryId) {
+  legend.innerHTML = LEGENDS[storyId] || LEGENDS.himachal;
+}
+
+renderLegend();
 
 
 document.body.appendChild(
@@ -4663,6 +4606,7 @@ async function enterStateCaseStudy(caseStudy) {
   STORY = storyConfig.chapters;
   activeDialogues = storyConfig.dialogues;
   activeStoryId = storyConfig.id;
+  renderLegend(activeStoryId);
   setFlockMarkerAsset(
     activeStoryId === 'arunachal'
       ? '/data/images/Yak.svg'

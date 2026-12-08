@@ -212,10 +212,10 @@ export const STORY = [
     They will move to high elevation in summer and the monsoon to take advantage of a seasonal flush of highly nutritious forage.
      They will escape the harsh winters of the high Himalaya, by spending the winter months grazing forests and village commons in the lower lying Himalayan foothills. 
      It is a remarkable journey that historically involves the traversing of valleys and mountain ranges, across a 250 km migratory route. `,
-    center: [77.15, 31.82],
-    zoom: 7.25,
-    pitch: 34,
-    bearing: -8,
+    center: [77.655845, 31.90132],
+    zoom: 7.26,
+    pitch: 1,
+    bearing: 0,
     routeProgress: 0,
     image: null,
     showLegend: false
