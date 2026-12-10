@@ -34,7 +34,7 @@ In western Arunachal Pradesh lies Monyul, the historic homeland of the Monpa peo
   {
     id: 'arunachal-nguybuche',
     eyebrow: 'Transition',
-    title: 'Ascending through the Mountain Forests',
+    title: 'Ascending Through the Mountain Forests',
     location: 'NGUYBUCHE',
     text: `By May, the household has reached Nguyubche, a summer halt surrounded by dense, temperate forests. As the route climbs away from the lower valleys, the landscape gradually changes. Wooded slopes give way to more open mountain terrain, where cooler conditions favour the movement of yaks and their hybrids. The family spends another five days before continuing towards the higher pastures. Their knowledge of forest trails, mountain routes and grazing conditions has developed through generations of moving livestock across the eastern Himalaya.`,
     detail: ``,

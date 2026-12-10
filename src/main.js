@@ -2044,6 +2044,24 @@ function setAutumnRouteProgressPaint(
   }
 }
 
+function setHimachalEndpointConnector(chapterId) {
+  const layerId = 'migration-route-endpoint-connectors';
+  if (!map.getLayer(layerId)) return;
+
+  const visible = ['ambota', 'ispur'].includes(chapterId);
+  map.setFilter(
+    layerId,
+    visible
+      ? ['==', ['get', 'chapterId'], chapterId]
+      : ['==', ['get', 'chapterId'], '__hidden__']
+  );
+  map.setLayoutProperty(
+    layerId,
+    'visibility',
+    visible ? 'visible' : 'none'
+  );
+}
+
 function updateRouteProgress(
   progress,
   options = {}
@@ -2079,6 +2097,9 @@ function updateRouteProgress(
   }
 
   const startProgress = flockProgress;
+  const routePaintTarget = Number.isFinite(options.routeLineProgress)
+    ? options.routeLineProgress
+    : p;
   const isAutumnReturn =
   options.migrationPhase === 'autumn-return';
   flockTravelDirection = isAutumnReturn ? -1 : 1;
@@ -2108,11 +2129,13 @@ function updateRouteProgress(
       const eased = elapsed * elapsed * elapsed
         * (elapsed * (elapsed * 6 - 15) + 10);
       const value = startProgress + (p - startProgress) * eased;
+      const routeValue = startProgress
+        + (routePaintTarget - startProgress) * eased;
 
       if (isAutumnReturn) {
-  setAutumnRouteProgressPaint(value, season);
+  setAutumnRouteProgressPaint(routeValue, season);
 } else {
-  setRouteProgressPaint(value, season);
+  setRouteProgressPaint(routeValue, season);
 }
 
 flockProgress = value;
@@ -2137,7 +2160,7 @@ updateJourneyPosition();
     isAutumnReturn
   ) {
     setAutumnRouteProgressPaint(
-      p,
+      routePaintTarget,
       season
     );
     flockProgress = p;
@@ -2148,7 +2171,7 @@ updateJourneyPosition();
 
 
   setRouteProgressPaint(
-    p,
+    routePaintTarget,
     season
   );
 
@@ -4969,6 +4992,7 @@ async function goToChapter(
       'route-labels',
       'migration-route',
       'migration-route-highlight',
+      'migration-route-endpoint-connectors',
       'kugti-sanctuary-fill',
       'kugti-sanctuary-outline'
     ].forEach(
@@ -4990,6 +5014,7 @@ async function goToChapter(
     );
 const isAutumnReturn =
   destination.migrationPhase === 'autumn-return';
+setHimachalEndpointConnector(destination.id);
 
 const targetProgress =
   getStoryRouteProgress(destination);
@@ -5013,13 +5038,19 @@ if (Number.isFinite(targetProgress) && destination.id !== 'full-route') {
 
 } else {
 
-  updateRouteProgress(
+      updateRouteProgress(
     targetProgress,
     {
       duration: transitionDuration,
       migrationPhase: isAutumnReturn
         ? 'autumn-return'
         : 'summer',
+      routeLineProgress:
+        isAutumnReturn
+          ? destination.id === 'ispur'
+            ? 0
+            : Math.max(0, targetProgress - 0.00035)
+          : undefined,
       season: getChapterSeason(destination)
     }
   );
@@ -5426,11 +5457,11 @@ map.on(
               ['linear'],
               ['zoom'],
               5,
-              1.2,
-              8,
               2,
+              8,
+              3,
               12,
-              3
+              4.5
             ],
             'line-opacity': 0.78
           }
@@ -5512,11 +5543,11 @@ map.on(
                 ['linear'],
                 ['zoom'],
                 3,
-                1.1,
-                6,
                 1.8,
+                6,
+                2.8,
                 10,
-                2.8
+                4
               ],
               'line-opacity': 0.82
             }
@@ -6324,6 +6355,80 @@ map.on(
 
       );
 
+      const endpointConnectorFeatures = ['ambota', 'ispur']
+        .map((chapterId) => {
+          const chapter = STORY.find(
+            (storyChapter) => storyChapter.id === chapterId
+          );
+          const pointFeature = pointsGeoJSON.features.find(
+            (feature) => String(feature.properties?.story_name)
+              .trim()
+              .toLowerCase()
+              === chapterId.replace('-', ' ')
+          );
+          const routeProgress = chapter?.routeStop
+            ? getRouteProgressForCoordinate(chapter.routeStop)
+            : null;
+          const routeCoordinate = Number.isFinite(routeProgress)
+            ? getRouteCoordinate(routeProgress)
+            : null;
+          const pointCoordinate = pointFeature?.geometry?.coordinates;
+
+          if (
+            !routeCoordinate
+            || !Array.isArray(pointCoordinate)
+          ) {
+            return null;
+          }
+
+          return {
+            type: 'Feature',
+            properties: { chapterId },
+            geometry: {
+              type: 'LineString',
+              coordinates: [routeCoordinate, pointCoordinate]
+            }
+          };
+        })
+        .filter(Boolean);
+
+      map.addSource(
+        'migration-route-endpoint-connectors',
+        {
+          type: 'geojson',
+          data: {
+            type: 'FeatureCollection',
+            features: endpointConnectorFeatures
+          }
+        }
+      );
+
+      map.addLayer({
+        id: 'migration-route-endpoint-connectors',
+        type: 'line',
+        source: 'migration-route-endpoint-connectors',
+        layout: {
+          visibility: 'none',
+          'line-cap': 'round',
+          'line-join': 'round'
+        },
+        paint: {
+          'line-color': '#55aadd',
+          'line-width': [
+            'interpolate',
+            ['linear'],
+            ['zoom'],
+            8,
+            1.6,
+            11,
+            2.8,
+            14,
+            4.5
+          ],
+          'line-opacity': 0.95
+        }
+      });
+
 
       // ======================================================
       // POINT SYMBOLS
@@ -6341,9 +6446,9 @@ map.on(
           'story-points',
 
         filter: [
-          '!=',
-          ['get', 'story_name'],
-          'Lagru'
+          'all',
+          ['!=', ['get', 'story_name'], 'Lagru'],
+          ['!=', ['get', 'story_name'], 'Kalapani']
         ],
 
         layout: {
@@ -6539,9 +6644,9 @@ map.on(
           'story-points',
 
         filter: [
-          '!=',
-          ['get', 'story_name'],
-          'Lagru'
+          'all',
+          ['!=', ['get', 'story_name'], 'Lagru'],
+          ['!=', ['get', 'story_name'], 'Kalapani']
         ],
 
         layout: {

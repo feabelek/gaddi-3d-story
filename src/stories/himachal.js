@@ -168,15 +168,6 @@ export const CHAPTER_DIALOGUES = {
       'Mohanlal: Water is part of the journey even when the destination is still far away.'
     ]
   },
-  'ambota-shiv-bari': {
-    speaker: 'Mohanlal',
-    role: 'On the final winter approach',
-    quote: 'Ambota and Shiv Bari bring the flock closer to the winter destination.',
-    conversation: [
-      'Mohanlal: These two places belong to one stretch of the return journey.',
-      'Mohanlal: By Shiv Bari, the animals know the long descent is almost complete.'
-    ]
-  },
   ispur: {
     speaker: 'Mohanlal',
     role: 'At Ispur',
@@ -195,6 +186,24 @@ export const CHAPTER_DIALOGUES = {
       'Mohanlal: From Ispur to Darcha and back again, every stop is part of the same cycle.',
       'Mohanlal: The flock remembers the route through the seasons, and so do we.'
     ]
+  },
+  ambota: {
+    speaker: 'Mohanlal',
+    role: 'On the road through Ambota',
+    quote: 'The roads bring opportunity, but they leave less room for the flock.',
+    conversation: [
+      'Mohanlal: We pass through Ambota quickly now.',
+      'Mohanlal: There is less open ground for the animals to rest and graze.'
+    ]
+  },
+  'shiv-bari': {
+    speaker: 'Mohanlal',
+    role: 'At the winter grazing grounds',
+    quote: 'The bans give the flock room to graze as winter begins.',
+    conversation: [
+      'Mohanlal: Shiv Bari is our first winter halt.',
+      'Mohanlal: We stay for a few weeks before moving on.'
+    ]
   }
 };
 
@@ -203,7 +212,7 @@ export const STORY = [
   {
     id: 'himachal',
     eyebrow: 'Case Study 01 · Western Himalaya',
-    title: 'A landscape shaped by movement',
+    title: 'A Landscape Shaped by Movement',
     location: 'Himachal Pradesh',
     text: `Himachal Pradesh is a mountainous state in the western Himalaya. 
     Extreme cold at higher elevations and steep slopes across the state have combined to make much of the landscape suboptimal from an agricultural standpoint. 
@@ -225,12 +234,9 @@ export const STORY = [
     eyebrow: 'Home Village',
     title: 'Where the Year Turns',
     location: 'BHARMOUR',
-    text: `Our journey follows Mohanlal, whose journey begins at his village, in Bharmour.
-Bharmour represents both a pause and a flurry of activity before the long climb to the summer pastures. 
-With Mohanlal focusing on the animals, his family tends to their small plots of wheat, barley, maize, and potatoes, which are carefully stored alongside fodder, fuel, and rations for the migrations and the upcoming winter. 
-Before departing for the summer grounds, Mohanlal leads his sheep and goats to the village dipping site, where each animal is washed in a medicated solution. It is a routine that is never skipped, as disease could threaten the herd’s health during the months of migration.
-Life in Bharmour is busy, yet it is also a time for gathering with the community, spending time with relatives, sharing news and gathering the energy needed for the climb ahead.
-`,
+    text: `Our journey begins with Mohanlal in his village of Bharmour, where the days before migration are filled with activity. While he tends to the animals, his family harvests and stores wheat, barley, maize and potatoes, along with fodder and winter rations.
+Before setting off, Mohanlal takes the herd to the village dipping site, where each animal is washed in a medicated solution to ward off disease along the way.
+Between preparations, there is time to meet relatives, catch up with neighbours and gather strength for the long climb to the summer pastures.`,
     detail: ``,
     center: [76.547306, 32.440468],
     zoom: 13.5,
@@ -255,10 +261,7 @@ Life in Bharmour is busy, yet it is also a time for gathering with the community
 
   location: 'HADSAR',
 
-  text: `En route Darcha, Mohanlal stops along multiple halt locations, 
-  Hadsar is one of them. Here the climb eases for a while. 
-  The sheep are let loose to rest and graze, and Mohanlal catches a break before the flock sets off again. 
-  These short pauses are part of the rhythm of the summer route, giving both herder and animals time to recover before the next stretch of the climb.`,
+  text: `On the way, Mohanlal stops along multiple halt locations, Hadsar is one of them. Here the climb eases for a while. The sheep are let loose to rest and graze, and Mohanlal catches a break before the flock sets off again. These short pauses are part of the rhythm of the summer route, giving both herder and animals time to recover before the next stretch of the climb.`,
 
   detail: ``,
 
@@ -295,11 +298,9 @@ bearing: 161.45,
     eyebrow: 'The Forest Passage',
     title: 'Through the Sanctuary',
     location: 'KUGTI',
-    text: `As Mohanlal and his flock move towards Kugti, they enter a landscape of forests, alpine meadows, and rugged mountain slopes.
-This region is part of the Kugti Wildlife Sanctuary, a protected landscape that provides habitat for Himalayan wildlife alongside the seasonal grazing routes used by pastoral communities.
-The mountains surrounding Kugti support a diversity of wildlife, including species such as Leopards, Himalayan black bears, wolves, martens, and weasels, well-adapted to the challenging conditions of the Western Himalaya.
-Some of these animals pose no threat, but predators can attack the flock, especially in forest clearings or near water sources. In recent years, such incidents have become more common, not only in these forests but also in winter grazing grounds, as expanding towns and farmland push wildlife closer to pastoral routes.
-`,
+    text: `As Mohanlal and his flock approach Kugti, they enter a landscape of dense forests, alpine meadows and rugged mountain slopes, within the Kugti Wildlife Sanctuary.
+
+These mountains shelter wildlife such as leopards, Himalayan black bears, wolves and martens. While many species pose little threat, predators can attack grazing flocks, particularly near forest clearings and water sources. Such encounters are becoming more frequent as expanding settlements and farmland bring wildlife closer to pastoral routes.`,
     detail: ``,
     center: [
   76.696903,
@@ -352,11 +353,8 @@ As part of his devotion, Mohanlal offers a sheep to the deity, a gesture of Bhak
 
   location: 'KUGTI PASS',
 
-  text: `Kugti Pass, rising over 5,000 meters, is one of the highest and most formidable pastoral passes in Himachal Pradesh. Linking the Chamba and Pangi valleys and shadowed by the sacred Manimahesh Kailash range, the pass is both a physical challenge and a spiritual threshold. 
-For Mohanlal, it marks the final test before reaching the lush alpine grasslands. Every step is carefully timed to avoid snowmelt or storms, and the risks of glacier collapse and steep ridges make the crossing a true test of endurance for both him and his flock.
-High above summer pastures, amidst tall mountains lie glaciers. Vast and slow-moving bodies of ice, they feed the main rivers and their streams, sustaining life as we know it. In places like Kugti Pass, shepherds come across these giants, which appear white under the blazing sun. For pastoralists, glaciers are important landmarks. They indicate the edge of the grazing land. 
-The journey over Kugti is a challenging but important part of his seasonal migration, marking the transition to the high summer pastures.
-`,
+    text: `Rising above 5,000 metres, Kugti Pass is one of Himachal Pradesh’s highest and most formidable pastoral crossings. Linking the Chamba and Pangi valleys, it is both a physical challenge and a spiritual threshold beneath the sacred Manimahesh Kailash range.
+For Mohanlal, this is the final test before reaching the summer pastures. Navigating steep ridges, unstable glaciers and unpredictable weather, he must carefully time the crossing to bring his flock safely across.`,
 
   detail: ``,
 
@@ -389,11 +387,10 @@ bearing: -101.59,
   {
     id: 'tandi',
     eyebrow: 'The River Confluence',
-    title: 'Where the Rivers Meet',
+    title: 'Where Rivers Meet the Route',
     location: 'TANDI',
-    text: `As Mohanlal moves beyond the challenging mountain passes, the landscape rises into the higher elevations of Lahaul, ranging from 3,500 to 5,500 meters. This cold desert region is open and sparse, with grasses, herbs, stunted blue pines, and low shrubs scattered across the slopes. 
-Tandi, at the confluence of the Chandra and Bhaga rivers forming the Chenab, has historically been an important tri-junction on the migration route connecting Leh, Killar, and Kaza. The gentle slopes here give Mohanlal and his flock a chance to rest and graze before the final journey into the higher summer pastures.
-`,
+    text: `Beyond the mountain passes, Mohanlal enters the high-altitude cold desert of Lahaul, where sparse grasses, herbs and low shrubs dot the rugged slopes.
+At Tandi, where the Chandra and Bhaga rivers meet to form the Chenab, he reaches an important junction linking the migration routes to Leh, Killar and Kaza. Its gentler slopes offer Mohanlal and his flock a welcome pause to rest and graze before the final ascent to the summer pastures.`,
     detail: `
     `,
     center: [76.983644, 32.557597],
@@ -414,10 +411,10 @@ Tandi, at the confluence of the Chandra and Bhaga rivers forming the Chenab, has
     eyebrow: 'Alpine Summer Pastures',
     title: 'What the Climb Was For',
     location: 'DARCHA',
-    text: `And at last, Mohanlal reaches the wide valleys of the high-altitude summer pastures. These broad, flat basins allow the flock to spread out and graze freely, giving him moments to rest, repair equipment, and prepare for the weeks ahead. The expansive alpine meadows, blanketed in snow for half the year, transform into lush green grazing grounds as the snow melts in early summer, fed by streams flowing from surrounding peaks.
-`,
-    detail: `From June to September, Mohanlal’s flock grazes these meadows intensively. It is also lambing season, when the sheep and goats give birth to their young. Mohanlal carefully tends to the newborns, ensuring they are protected from predators and sudden changes in weather, while making the most of the rich pastures. 
-`,
+    text: `At last, Mohanlal reaches the alpine meadows of the summer pastures. As the snow melts, the valleys turn lush and green, offering abundant grazing for his flock and space for him to rest and tend to his equipment.
+From June to September, the flock grazes here, while lambing season brings new life to the herd. Mohanlal watches over the newborns, protecting them from predators and harsh weather.
+After months on the move, the summer pastures give Mohanlal and his flock a few months of grazing and respite before the journey home begins.`,
+    detail: ``,
     center: [77.198028, 32.671213],
     zoom: 13.5,
     pitch: 52,
@@ -437,10 +434,8 @@ Tandi, at the confluence of the Chandra and Bhaga rivers forming the Chenab, has
     eyebrow: 'The Migration · Summer Route',
     title: 'Tracing the Ascent',
     location: 'From Bharmour to Darcha',
-    text: `Before the journey turns back, we see where we started and where we reached. From Bharmour, Mohanlal and his flock have climbed towards the high pastures of Lahaul, following the snow as it retreats and the grass as it appears.
-The route is not a straight line. It rises in stages, through valleys, forests and river crossings, with each stop timed to the season and the pasture ahead..
-Seen together, the stops form a single ascent, one half of a yearly cycle that the herders have followed for generations. Now, with the summer route traced, we turn back and retrace our steps towards the winter grounds.
-`,
+    text: `Before turning back, we pause to look at how far Mohanlal and his flock have travelled. From Bharmour, they have climbed towards the high pastures of Lahaul, following the retreating snow and the emergence of fresh grass.
+The route unfolds in stages, through valleys, forests and river crossings, each stop shaped by the seasons and the pastures ahead. Together, these stops trace one half of an annual cycle followed by herders for generations. With the summer journey complete, it is time to retrace their steps towards the winter grounds.`,
     detail: ``,
     center: [76.923171, 32.542367],
     zoom: 10.042,
@@ -458,12 +453,8 @@ Seen together, the stops form a single ascent, one half of a yearly cycle that t
     eyebrow: 'Shearing and Rest',
     title: 'As the Season Turns',
     location: 'HADSAR',
-    text: `As summer draws to a close, the shepherds begin
-      their return from the high-altitude grazing grounds
-      of Lahaul. The route is familiar, but the flock and
-      the landscape are moving into a different season.`,
-    detail: `From Hadsar onward, the story turns toward the
-      winter migration and the lower valleys.`,
+    text: `As summer draws to a close, Mohanlal and his flock begin their descent from the high pastures of Darcha, retracing their route towards Bharmour. The return journey also marks a shift in the pastoral calendar. At Hadsar, the flock pauses for wool shearing, an important seasonal activity that takes place as the sheep make their way back to the winter grounds. With the shearing complete, Mohanlal continues the journey home.`,
+    detail: ``,
     center: [76.61323, 32.450849],
     zoom: 14.119,
     pitch: 54.5,
@@ -477,9 +468,8 @@ Seen together, the stops form a single ascent, one half of a yearly cycle that t
     eyebrow: 'The Gaddi Homelands',
     title: 'The Gadderan',
     location: 'Gadderan Belt · Bharmour · Holi · Deol',
-    text: `The home villages of the Gaddi pastoralists lie in the mid-elevations, offering both shelter and strategic location along their migration routes. Settlements like Deol, Holi, Bharmour, and others are tucked into the valleys of the Ravi River and its tributaries in the eastern region of Chamba district, often known as the Gadderan. For generations, this has been the heartland of Gaddi life.
-Here, families maintain houses built of wood and stone, surrounded by terraced fields and guarded by ancient temples. Narrow mountain paths connect one village to the next, weaving through pine forests and across the sound of rushing rivers. This belt is more than a resting point; it is a major pit stop before the herders move towards the high summer pastures or descend to the winter grazing lands. It is where animals are rested, supplies are restocked and gathered, and family ties renewed before the long seasonal journeys continue.
-`,
+    text: `Nestled in the mid-elevation valleys of the Ravi and its tributaries, villages like Deol, Holi and Bharmour form the heartland of Gaddi pastoral life, a region known as the Gadderan. For generations, these settlements have been home to Gaddi families, with wood-and-stone houses, terraced fields and ancient temples dotting the landscape.
+Connected by winding mountain paths, these villages are more than home. They are vital stopping points along the migration route, where herders rest their animals, replenish supplies and reconnect with family before setting out towards the summer pastures or winter grazing grounds.`,
     detail: ``,
     center: [76.50124, 32.398823],
     zoom: 11.823,
@@ -494,9 +484,8 @@ Here, families maintain houses built of wood and stone, surrounded by terraced f
     eyebrow: 'The Autumn Crossing',
     title: 'Jalsu Pass',
     location: 'JALSU PASS',
-    text: `For Mohanlal, a pass is more than a point on a map, it is the true bridge between seasons. Mountain passes link entire valleys and grazing grounds. Known as the “Gateway to Chamba,” sitting at an altitude of over 3000 m, Jalsu Pass connects the Kangra and Chamba valleys. It marks the start of the Dhauladhar range. 
-Crossing, however, is a race against the day. Mohanlal starts before sunrise, knowing the frozen snow at the top will begin to soften once the sun is up, making the path slippery and dangerous. There is no time to linger; man and flock must move quickly before melting snow, loose rock, or sudden weather closes the way. Only when he stands safely on the other side does he allow himself to breathe.
-`,
+    text: `For Mohanlal, a mountain pass is more than a point on a map; it is a bridge between seasons and grazing grounds. Jalsu Pass, known as the “Gateway to Chamba”, sits above 3,000 metres and connects the Kangra and Chamba valleys across the Dhauladhar range.
+The crossing is a race against the sun. Mohanlal sets out before sunrise, while the snow is still frozen and firm. As temperatures rise, the path grows slippery and dangerous. He must keep his flock moving, navigating loose rocks and unpredictable weather before the mountain becomes impassable.`,
     detail: ``,
     center: [76.682568, 32.204868],
     zoom: 13.105,
@@ -511,9 +500,7 @@ Crossing, however, is a race against the day. Mohanlal starts before sunrise, kn
     eyebrow: 'Trade Markets',
     title: 'The Animals Change Hands',
     location: 'SOKHRU · GALUA TIKKAR',
-    text: `Down the pass and onto the lower hills, Mohanlal stops along Sokhru and Galua Tikkar, markets where livestock have been bought and sold for centuries. 
-    Pastoralists here often sell their fully grown male sheep and goats, while keeping more females in the flock to maintain reproduction for the coming seasons. 
-    The income from these sales supports their households and helps sustain the seasonal migration.`,
+    text: `Down the pass and onto the lower hills, Mohanlal stops along Sokhru and Galua Tikkar, markets where livestock have been bought and sold for centuries. Pastoralists here often sell their fully grown male sheep and goats, while keeping more females in the flock to maintain reproduction for the coming seasons. The income from these sales supports their households and helps sustain the seasonal migration.`,
     detail: ``,
     center: [76.626734, 32.10866],
     zoom: 13.595,
@@ -528,34 +515,15 @@ Crossing, however, is a race against the day. Mohanlal starts before sunrise, kn
     eyebrow: 'Winter Migration · Transit Stops',
     title: 'A Night, Maybe Two',
     location: 'SULLAH · DHEERAL · THURAL',
-    text: `On parts of his journey, Mohanlal halts only for a day or two before moving on. A padav, or a halt, is an essential part of the journey and never picked fresh. These shortstops depend on the availability of fodder and water and are often made to keep pace with the herding cycle. 
-In recent years, land use changes have altered many of these traditional halt points. In the foothills, some of the former pasturelands have been replaced with plantations, leaving less space for animals to graze. At the same time, theft has become a growing concern, with reports of animals being taken in large numbers. These risks make herders wary, encouraging them to move through such areas quickly rather than stay.
-With urban growth, expanding farmland, and restrictions on forest access, good pasture and water access is now harder to find, often forcing Mohanlal to cover more distance each day. 
-`,
+    text: `Along the route, Mohanlal sometimes stops for just a day or two at a padav, or traditional halt point. These stops are chosen based on the availability of fodder and water, and the needs of the herding cycle.
+But these familiar resting places are changing. In the foothills, plantations have replaced former grazing grounds, while concerns over livestock theft make herders reluctant to linger. Urban expansion, growing farmland and restrictions on forest access have further reduced access to pasture and water.
+With fewer safe and suitable places to stop, Mohanlal is often left covering longer distances each day, moving his flock through areas where his community once found room to rest.`,
     detail: ``,
     center: [76.440984, 32.005587],
-    zoom: 12.48,
+    zoom: 11.963,
     pitch: 22.48,
     bearing: -104.32,
     routeStop: [76.44270766632877, 31.94162869120387],
-    showLegend: true
-  },
-  {
-    id: 'kalapani',
-    migrationPhase: 'autumn-return',
-    eyebrow: 'The Ban Lands',
-    title: 'Into the Forest',
-    location: 'KALAPANI',
-    text: `From here, Mohanlal enters forest country, and winter grazing begins in earnest. On his way south and downhill, he passes through dense forests. The grazing areas here are called ban, the winter pastures, and no payments are made for grazing in them.
-His route runs through the Kalatop Khajjiar Wildlife Sanctuary, where he can stay only a few nights in one place as wildlife is close, so the journey is mostly steady, with only short pauses.
-Each camp is packed up almost as soon as it is set. The journey here is less a march than a steady rotation of grazing, resting and moving on again.
-`,
-    detail: ``,
-    center: [76.278057, 31.939055],
-    zoom: 14.999,
-    pitch: 61,
-    bearing: 78.34,
-    routeStop: [76.28003, 31.93961],
     showLegend: true
   },
   {
@@ -564,11 +532,8 @@ Each camp is packed up almost as soon as it is set. The journey here is less a m
     eyebrow: 'A Passage Across the River',
     title: 'Crossing the Water',
     location: 'DEHRA GOPIPUR',
-    text: `For Mohanlal, rivers are a constant presence on the journey. From the green banks of the Beas in Kangra to the cold, rushing waters of the Chenab in Lahaul, they mark important stopping points, and many campsites are set up on riverbanks where the water is fresh and grazing is plentiful.
-Crossings are where the river becomes a risk. In summer, rain and snowmelt make the current fast and strong, and a flock can be swept away. Mohanlal keeps alternate crossing points in mind, times his crossings for early morning or evening to avoid the midday swell, and prepares in advance for the worst.
-At Dehra Gopipur, a large, modern metal bridge changes this. The sight is striking: hundreds of sheep and goats moving in a steady stream over steel, high above the water.
-For herders, such bridges have changed the nature of the crossing. Where the flock once had to wait for the water to drop, or risk fording a swollen channel, a bridge offers safe passage in almost any season. Animals are less likely to be lost, and time once spent searching for a safe place can go into the journey itself. The old routes remain, but modern infrastructure now makes them easier to follow.
-`,
+    text: `Rivers are constant companions on Mohanlal’s journey, offering fresh water, grazing and places to camp. But crossing them can be dangerous, especially when monsoon rains and melting snow swell the currents. Mohanlal must carefully time each crossing to keep his flock safe.
+At Dehra Gopipur, a modern metal bridge offers a safer passage. Hundreds of sheep and goats cross above the rushing water, turning a once-risky crossing into a smoother part of the journey.`,
     detail: ``,
     center: [76.218881, 31.879169],
     zoom: 14.698,
@@ -578,18 +543,32 @@ For herders, such bridges have changed the nature of the crossing. Where the flo
     showLegend: true
   },
   {
-    id: 'ambota-shiv-bari',
+    id: 'ambota',
     migrationPhase: 'autumn-return',
     eyebrow: 'The Settled Landscape',
-    title: 'Where the Country Fills In',
-    location: 'AMBOTA · SHIV BARI',
-    text: `As Mohanlal moves forward, the path begins to pass near towns and growing settlements. Roads bring both opportunity and risk. They make it easier to reach markets, veterinary care and supply points, but heavy traffic and tourist vehicles are a constant danger, and livestock losses in accidents are not uncommon.
-Urban expansion and dense road networks, while beneficial for many, have become obstacles in the age-old rhythm of seasonal movement.  As towns and roads spread, open grazing land shrinks, pushing herders onto longer routes and leaving less fodder for the flock. Mohanlal moves through both Shivbari and Ambota quickly, with little reason to linger in the country that keeps filling in around him.
-`,
+    title: 'Where the Country Stops Feeling Ours',
+    location: 'AMBOTA',
+    text: `As Mohanlal passes through Ambota, the familiar landscape gives way to widening roads, tourist traffic and expanding settlements. While roads offer access to markets, veterinary care and supplies, they also bring the risk of accidents and leave less room for the flock to graze. With fewer open spaces and little reason to linger, Mohanlal moves through Ambota quickly, continuing along the route ahead.`,
     detail: ``,
-    center: [76.071902, 31.655893],
-    zoom: 13.9,
-    pitch: 47.95,
+    center: [76.049487, 31.671965],
+    zoom: 14.5,
+    pitch: 35,
+    bearing: 0,
+    routeStop: [76.049487, 31.671965],
+    showLegend: true
+  },
+  {
+    id: 'shiv-bari',
+    migrationPhase: 'autumn-return',
+    eyebrow: 'Winter Grazing Grounds',
+    title: 'Grazing the Bans',
+    location: 'SHIV BARI',
+    text: `As Mohanlal moves south and downhill, winter grazing begins in earnest. He enters the bans, the winter grazing areas where his flock feeds without grazing fees. With forage scattered across different locations, the journey unfolds through a series of shorter stays, each lasting a few weeks.
+The first of these winter halts is Shiv Bari. Here, Mohanlal settles with his flock for the next two to three weeks, allowing the animals to graze and rest before the journey continues.`,
+    detail: ``,
+    center: [76.083915, 31.637629],
+    zoom: 14.5,
+    pitch: 35,
     bearing: 0,
     routeStop: [76.08379387974247, 31.639537307180802],
     showLegend: true
@@ -600,10 +579,9 @@ Urban expansion and dense road networks, while beneficial for many, have become 
     eyebrow: 'Winter Grazing Grounds',
     title: 'Where the Journey Comes to Rest',
     location: 'ISPUR',
-    text: `After months on the move, Mohanlal reaches Ispur, the last destination of his journey. Here, in the foothills between 300 and 1,500 metres, he arrives in some of the most fertile and densely settled parts of the state. Heavy irrigation and river systems feed wide valleys rich in sediment, supporting both farming and varied vegetation.
-Post-harvest fields once offered secure penning for months at a time, with warmth, protection and crop stubble for the flock. The manure enriched the farmers' soil, a reciprocal arrangement between cultivators and herders. Today such long-term agreements are rare. Grazing is thinner and mostly paid for, and herders graze opportunistically in open fields, fallow patches and forest edges, while wool earns less every year and the knowledge of old breeds and grazing systems grows harder to pass on.
-Even so, the journey still pays, and the call of the mountains endures. It is how Mohanlal earns, but it is also a way of life. His route is one among many, from Kangra, Kullu and Kinnaur, some reaching Ladakh, Uttarakhand or Punjab. As the weather shifts and the mountains change, uncertainty remains the one constant, and the herders have always found their way through it.
-`,
+    text: `After months on the move, Mohanlal reaches Ispur, the final destination of his journey. Set in the fertile foothills, its river-fed valleys support extensive farming and grazing, offering a contrast to the high-altitude pastures he has left behind.
+In the past, post-harvest fields allowed herders to pen their flocks for months, while manure enriched the farmers' soil. Today, such arrangements are increasingly rare. Grazing is harder to access and often comes at a cost, while wool prices continue to decline.
+For now, the flock has reached its winter grounds. With the animals settled and the season's journey complete, Mohanlal begins preparing for the next cycle of migration.`,
     detail: ``,
     center: [76.189298, 31.503704],
     zoom: 15.994,
@@ -617,11 +595,9 @@ Even so, the journey still pays, and the call of the mountains endures. It is ho
     eyebrow: 'A Landscape of Many Journeys',
     title: 'One Route Among Many',
     location: '',
-    text: `In the Himalayas, pastoralism is a way of life that has taken shape over centuries. By moving seasonally with their herds, pastoralists make use of different grazing areas, keep their animals healthy, and support their families through livestock, wool, milk, and trade. Their journeys are not only practical but also cultural, weaving together people, animals, and landscapes in a way that sustains both livelihoods and ecosystems. These seasonal movements help maintain a balance between humans and the fragile mountain environment, ensuring that resources are used without being exhausted.In the Himalayas, pastoralism is a way of life that has taken shape over centuries. By moving seasonally with their herds, pastoralists make use of different grazing areas, keep their animals healthy, and support their families through livestock, wool, milk, and trade. Their journeys are not only practical but also cultural, weaving together people, animals, and landscapes in a way that sustains both livelihoods and ecosystems. These seasonal movements help maintain a balance between humans and the fragile mountain environment, ensuring that resources are used without being exhausted.
-Yet shrinking pastures, expanding towns and changing weather make this way of life harder to continue. Protecting migration routes, grazing lands and traditional practices is vital, not only for pastoral communities but for the resilience of the wider Himalayan environment.
-From the high pastures of Darcha to the winter grounds of the foothills in Ispur, we have walked alongside Mohanlal through forests, rivers, roads and towns. Mohanlal's journey is one of many followed each year by the Gaddi pastoralists of Himachal Pradesh.
-By making these migrations visible through maps and stories, we can ensure the value of pastoralism is recognised in conversations about sustainability, culture and the future of the Himalayas. The atlas that follows begins with that view.
-`,
+    text: `For centuries, pastoralism has shaped life in the Himalayas. Through seasonal migration, pastoralists move their herds between grazing grounds, sustaining their livelihoods through livestock, wool, milk and trade. These journeys connect people, animals and landscapes, making use of the varied resources of the mountains.
+Yet shrinking pastures, expanding settlements and changing weather are making these journeys increasingly difficult. Protecting migration routes, grazing lands and traditional practices is essential to the future of pastoral communities and the Himalayan environment.
+From the summer pastures of Darcha to the winter grounds of Ispur, we have followed Mohanlal through forests, rivers, mountain passes and growing towns. His journey is one of many undertaken each year by Gaddi pastoralists, whose seasonal movements continue to shape the landscapes and communities of Himachal Pradesh.`,
     detail: ``,
     center: [76.742734, 32.02601],
     zoom: 8.868,

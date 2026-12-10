@@ -34,10 +34,9 @@ export const HIMACHAL_ELEVATION_PROFILE = {
       { id: 'sullah-dheeral-thural', label: 'Sullah', distance: 102, elevation: 1500 },
       { id: 'sullah-dheeral-thural', label: 'Dheera', distance: 108, elevation: 1500 },
       { id: 'sullah-dheeral-thural', label: 'Thural', distance: 116, elevation: 1500 },
-      { id: 'kalapani', label: 'Kalapani', distance: 146, elevation: 700 },
       { id: 'dehra-gopipur', label: 'Dehra Gopipur', distance: 167, elevation: 500 },
-      { id: 'ambota-shiv-bari', label: 'Ambota', distance: 203, elevation: 475, range: [450, 500] },
-      { id: 'ambota-shiv-bari', label: 'Shiv Bari', distance: 226, elevation: 475, range: [450, 500] },
+      { id: 'ambota', label: 'Ambota', distance: 203, elevation: 475, range: [450, 500] },
+      { id: 'shiv-bari', label: 'Shiv Bari', distance: 226, elevation: 475, range: [450, 500] },
       { id: 'ispur', label: 'Ispur', distance: 237, elevation: 400 }
     ]
   }
