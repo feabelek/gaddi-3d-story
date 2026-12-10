@@ -1109,6 +1109,24 @@ body.image-viewer-open {
 }
 
 
+#image-viewer-credit {
+  padding: 10px 54px 0;
+
+  color: rgba(246, 242, 233, 0.62);
+  font-family: "Nunito Sans", Inter, Helvetica, Arial, sans-serif;
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-align: center;
+  text-transform: none;
+  box-sizing: border-box;
+}
+
+
+#image-viewer-credit:empty {
+  min-height: 20px;
+}
+
+
 #image-viewer-count {
   color: rgba(246, 242, 233, 0.55);
 }

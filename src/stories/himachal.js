@@ -1,9 +1,18 @@
 export const IMAGES = {
-  bharmour: '/data/states/himachal/images/Bharmour.png',
-  dipping: '/data/states/himachal/images/Bharmour_goat_dipping.png',
-  jalsu: '/data/states/himachal/images/jalsu_pass.png',
-  temple: '/data/states/himachal/images/kartik_swami_temple.png',
-  darcha: '/data/states/himachal/images/Darcha.jpg'
+  hadsarShearing:
+    '/data/states/himachal/images/Shearing_Hadsar_Adith_Gopala_Krishna.JPG',
+  kugtiPassA:
+    '/data/states/himachal/images/5A_Kugti_Pass_Atrijit_Das.jpg',
+  kugtiPassB:
+    '/data/states/himachal/images/5B_Kugti_Pass_Atrijit_Das.jpg',
+  darchaA: '/data/states/himachal/images/7A_Darcha_Adith.JPG',
+  darchaB:
+    '/data/states/himachal/images/7B_Darcha_Adith_Gopala_Krishna.JPG',
+  vidurDatt: '/data/states/himachal/images/10A_Vidur_Datt.jpg',
+  jalsuPassA:
+    '/data/states/himachal/images/11_Jalsu_Pass_Hashmat Singh.JPG',
+  jalsuPassB:
+    '/data/states/himachal/images/Jalsu_Pass_Hashmat Singh.JPG'
 };
 
 
@@ -244,8 +253,8 @@ Between preparations, there is time to meet relatives, catch up with neighbours 
     bearing: 128.7,
     routeProgress: 0.035,
     routeStop: [76.5326151804133, 32.4444683599394],
-    image: IMAGES.bharmour,
-    secondImage: IMAGES.dipping,
+    image: null,
+    secondImage: null,
     showLegend: true
   },
   // ----------------------------------------------------------
@@ -315,7 +324,7 @@ bearing: -59.46,
     routeProgress: 0.30,
     routeStop: [76.70291390105247, 32.46933363515453],
     showKugtiContext: true,
-    image: IMAGES.jalsu,
+    image: null,
     secondImage: null,
     showLegend: true
   },
@@ -337,7 +346,7 @@ As part of his devotion, Mohanlal offers a sheep to the deity, a gesture of Bhak
     routeProgress: 0.34,
     routeStop: [76.73502, 32.47985],
     showKugtiContext: true,
-    image: IMAGES.temple,
+    image: null,
     secondImage: null,
     showLegend: true
   },
@@ -376,9 +385,9 @@ bearing: -101.59,
 
   showKugtiContext: true,
 
-  image: null,
+  image: IMAGES.kugtiPassA,
 
-  secondImage: null,
+  secondImage: IMAGES.kugtiPassB,
 
   showLegend: true
 },
@@ -422,8 +431,12 @@ After months on the move, the summer pastures give Mohanlal and his flock a few 
     routeProgress: 1,
     routeStop: [77.19755939568283, 32.67493238488826],
     showKugtiContext: true,
-    image: IMAGES.darcha,
+    image: IMAGES.darchaA,
     secondImage: null,
+    gallery: [
+      IMAGES.darchaA,
+      IMAGES.darchaB
+    ],
     showLegend: true
   },
 
@@ -460,6 +473,7 @@ The route unfolds in stages, through valleys, forests and river crossings, each 
     pitch: 54.5,
     bearing: -85.73,
     routeStop: [76.61125696114797, 32.4548878877319],
+    image: IMAGES.hadsarShearing,
     showLegend: true
   },
   {
@@ -476,6 +490,7 @@ Connected by winding mountain paths, these villages are more than home. They are
     pitch: 49,
     bearing: 105.61,
     routeStop: [76.5871364, 32.3045906],
+    image: IMAGES.vidurDatt,
     showLegend: true
   },
   {
@@ -492,6 +507,8 @@ The crossing is a race against the sun. Mohanlal sets out before sunrise, while 
     pitch: 64.5,
     bearing: 154.76,
     routeStop: [76.68357, 32.184],
+    image: IMAGES.jalsuPassA,
+    secondImage: IMAGES.jalsuPassB,
     showLegend: true
   },
   {

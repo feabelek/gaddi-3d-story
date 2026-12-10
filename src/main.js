@@ -838,6 +838,8 @@ imageViewer.innerHTML = `
 
     </div>
 
+    <div id="image-viewer-credit"></div>
+
     <div
       class="image-viewer-dots"
       aria-label="Image selection"
@@ -870,6 +872,11 @@ const imageViewerCount =
     '#image-viewer-count'
   );
 
+const imageViewerCredit =
+  imageViewer.querySelector(
+    '#image-viewer-credit'
+  );
+
 
 const imageViewerDots =
   imageViewer.querySelector(
@@ -898,6 +905,20 @@ const imageViewerNext =
 let imageViewerImages = [];
 let imageViewerIndex = 0;
 let imageViewerTouchStartX = 0;
+
+function getImageCredit(src) {
+  const filename = decodeURIComponent(src.split('/').pop() || '');
+  const credits = [
+    ['7A_Darcha_Adith', 'Adith Gopala Krishna'],
+    ['Adith_Gopala_Krishna', 'Adith Gopala Krishna'],
+    ['Adith', 'Adith'],
+    ['Atrijit_Das', 'Atrijit Das'],
+    ['Vidur_Datt', 'Vidur Datt'],
+    ['Hashmat Singh', 'Hashmat Singh']
+  ];
+  const match = credits.find(([token]) => filename.includes(token));
+  return match?.[1] || '';
+}
 
 
 function renderImageViewerImage(
@@ -933,6 +954,9 @@ function renderImageViewerImage(
 
   imageViewerCount.textContent =
     `${String(imageViewerIndex + 1).padStart(2, '0')} / ${String(imageViewerImages.length).padStart(2, '0')}`;
+
+  imageViewerCredit.textContent =
+    `Picture Credits: ${image.credit || '—'}`;
 
   imageViewerDots.innerHTML =
     imageViewerImages.map(
@@ -1128,13 +1152,15 @@ function bindStoryImages(
   chapter
 ) {
 
-  const images = [
+  const imageSources = chapter.gallery || [
     chapter.image,
     chapter.secondImage
-  ].filter(Boolean).map(
+  ];
+  const images = imageSources.filter(Boolean).map(
     (src, index) => ({
       src,
-      alt: `${chapter.location} image ${index + 1}`
+      alt: `${chapter.location} image ${index + 1}`,
+      credit: getImageCredit(src)
     })
   );
 
